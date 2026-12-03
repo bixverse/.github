@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Question or usage help
+    url: https://github.com/orgs/bixverse/discussions/categories/q-a
+    about: Not sure it's a bug? Ask in Q&A first. Usage questions filed as issues get moved there.
+  - name: Ideas and general chat
+    url: https://github.com/orgs/bixverse/discussions
+    about: Method requests, roadmap, things you built with bixverse.

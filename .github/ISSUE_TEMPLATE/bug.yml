@@ -1,0 +1,61 @@
+name: Bug report
+description: Something crashes, gives wrong numbers or behaves differently from the docs.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. A small reproducible example gets a bug fixed
+        ten times faster than a description of one.
+  - type: dropdown
+    id: layer
+    attributes:
+      label: Which interface?
+      options:
+        - R
+        - Python
+        - Rust
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Package or crate version. Dev build? Give the commit.
+      placeholder: "0.10.0"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: Wrong results count as bugs. Say what you compared against (e.g. the reference R or Python implementation) and how far off it is.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproducible example
+      description: |
+        Code that runs from a clean session. Can't share the data? Simulate
+        something that triggers it, or tell us the dimensions and sparsity.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Error message or backtrace
+      description: The full thing, not just the last line. For Rust panics, rerun with `RUST_BACKTRACE=1`.
+      render: text
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment
+      description: |
+        R: `sessionInfo()`. Python: `python -V` and `pip list | grep -i <package>`.
+        Rust: `rustc -V` and the target. GPU bugs: the GPU and the backend
+        (Metal, Vulkan, CUDA).
+      render: text
+    validations:
+      required: true

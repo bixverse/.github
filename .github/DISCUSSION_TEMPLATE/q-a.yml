@@ -1,0 +1,19 @@
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What are you trying to do, and where are you stuck?
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: What you've tried
+      description: Code helps. Errors help more.
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: Package and version
+      placeholder: "bixverse 0.10.0 (R)"

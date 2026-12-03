@@ -1,0 +1,29 @@
+name: Feature request
+description: A method, an option or an interface you'd like to see.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What do you want?
+      description: Be concrete. "Support X in function Y" beats "better support for spatial".
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why?
+      description: What are you trying to do, and what's stopping you today?
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: Reference implementation or paper
+      description: Porting a method? Link the paper and the original code. Rewrites get validated against it, so this matters.
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Can you help?
+      options:
+        - label: I'm happy to open a PR or test a branch
