@@ -5,10 +5,13 @@
   </picture>
 </p>
 
-Computational biology methods, (re)written in Rust and served to R and Python.
-Single cell, bulk transcriptomics, enrichment, networks, embeddings, nearest
-neighbour search. Analyse a million cells on a laptop (fast), with GPU kernels
-where they pay off written as `wgpu` to be agnostic to your hardware.
+## *bix* as in bioinformatics, *verse* as in universe.
+
+Computational biology and bioinformatics methods, (re)written in Rust and served
+to R and Python. Single cell, bulk transcriptomics, enrichment, networks,
+embeddings, nearest neighbour search. Analyse a million cells on a laptop
+(fast), with GPU kernels where they pay off written as `wgpu` to be agnostic to
+your hardware.
 
 ## R
 
