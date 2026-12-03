@@ -5,13 +5,13 @@
   </picture>
 </p>
 
-## *bix* as in bioinformatics, *verse* as in universe.
+<p align="center"><em><b>bix</b> as in bioinformatics, <b>verse</b> as in universe.</em></p>
 
 Computational biology and bioinformatics methods, (re)written in Rust and served
 to R and Python. Single cell, bulk transcriptomics, enrichment, networks,
 embeddings, nearest neighbour search. Analyse a million cells on a laptop
-(fast), with GPU kernels where they pay off written as `wgpu` to be agnostic to
-your hardware.
+(fast). Where a GPU pays off, the kernels are written in cubecl on top of
+`wgpu`, so they run on Metal, Vulkan or DX12 alike.
 
 ## R
 
@@ -28,7 +28,7 @@ your hardware.
 install.packages("bixverse", repos = c("https://gregorlueg.r-universe.dev", "https://cloud.r-project.org"))
 ```
 
-## Rust, with Python bindings on PyPI
+## Python and Rust.
 
 | Crate | What it does |
 |---|---|
@@ -42,6 +42,10 @@ install.packages("bixverse", repos = c("https://gregorlueg.r-universe.dev", "htt
 | [evoc-rs](https://github.com/GregorLueg/evoc-rs) | EVoC clustering |
 | [node2vec-rs](https://github.com/GregorLueg/node2vec-rs) | node2vec on CPU or via Burn |
 
+```
+uv pip install scbix   # or bixverse, ann-search, manifolds-rs
+```
+
 ## Rust
 
 | Crate | What it does |
@@ -54,3 +58,7 @@ install.packages("bixverse", repos = c("https://gregorlueg.r-universe.dev", "htt
 
 Benchmarks against other single cell suites live in
 [single-cell-benchmark](https://github.com/GregorLueg/single-cell-benchmark).
+
+Questions, ideas, or something you built with it? Head to
+[Discussions](https://github.com/orgs/bixverse/discussions). Maintained by
+[Gregor Lueg](https://github.com/GregorLueg).
