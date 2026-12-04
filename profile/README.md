@@ -13,7 +13,29 @@ embeddings, nearest neighbour search. Analyse a million cells on a laptop
 (fast). Where a GPU pays off, the kernels are written in cubecl on top of
 `wgpu`, so they run on Metal, Vulkan or DX12 alike.
 
+## Python and Rust.
+
+Rust crates with Python wiring.
+
+| Crate | What it does |
+|---|---|
+| [bixverse-rs](https://github.com/GregorLueg/bixverse-rs) | The numerical engine behind bixverse: single cell (also in Python), bulk and graph numerics. |
+| [scbix](https://github.com/GregorLueg/scbix) | AnnData front end to bixverse-rs |
+| [ann-search-rs](https://github.com/GregorLueg/ann-search-rs) | Approximate nearest neighbour indices |
+| [manifolds-rs](https://github.com/GregorLueg/manifolds-rs) | 2D embeddings: UMAP, tSNE, diffusion maps |
+| [edge-rs](https://github.com/GregorLueg/edge-rs) | edgeR, limma-voom and NEBULA, with GPU support for NEBULA |
+| [bonsai-rs](https://github.com/GregorLueg/bonsai-rs) | Bonsai tree-based visualisation |
+| [cnv-sc-rs](https://github.com/GregorLueg/cnv-sc-rs) | Copy number variation calling in single cell tumour data |
+| [evoc-rs](https://github.com/GregorLueg/evoc-rs) | EVoC clustering |
+| [node2vec-rs](https://github.com/GregorLueg/node2vec-rs) | node2vec on CPU or via Burn |
+
+```
+uv pip install bixverse # or scbix, ann-search, manifolds-rs
+```
+
 ## R
+
+R packages that use `rextendr` to wire up the Rust code into R.
 
 | Package | What it does |
 |---|---|
@@ -28,32 +50,14 @@ embeddings, nearest neighbour search. Analyse a million cells on a laptop
 install.packages("bixverse", repos = c("https://gregorlueg.r-universe.dev", "https://cloud.r-project.org"))
 ```
 
-## Python and Rust.
-
-| Crate | What it does |
-|---|---|
-| [bixverse-rs](https://github.com/GregorLueg/bixverse-rs) | The engine behind bixverse: single cell, bulk and graph numerics |
-| [scbix](https://github.com/GregorLueg/scbix) | AnnData front end to bixverse-rs |
-| [ann-search-rs](https://github.com/GregorLueg/ann-search-rs) | Approximate nearest neighbour indices |
-| [manifolds-rs](https://github.com/GregorLueg/manifolds-rs) | 2D embeddings: UMAP, tSNE, diffusion maps |
-| [edge-rs](https://github.com/GregorLueg/edge-rs) | edgeR, limma-voom and NEBULA, with GPU support for NEBULA |
-| [bonsai-rs](https://github.com/GregorLueg/bonsai-rs) | Bonsai tree-based visualisation |
-| [cnv-sc-rs](https://github.com/GregorLueg/cnv-sc-rs) | Copy number variation calling in single cell tumour data |
-| [evoc-rs](https://github.com/GregorLueg/evoc-rs) | EVoC clustering |
-| [node2vec-rs](https://github.com/GregorLueg/node2vec-rs) | node2vec on CPU or via Burn |
-
-```
-uv pip install bixverse # or scbix, ann-search, manifolds-rs
-```
-
 ## Rust
 
+Pure Rust crates.
+
 | Crate | What it does |
 |---|---|
-| [milk-rs](https://github.com/GregorLueg/milk-rs) | Port of MILK |
 | [sanity-sc-rs](https://github.com/GregorLueg/sanity-sc-rs) | Clean room port of Sanity |
 | [splatter-sc](https://github.com/GregorLueg/splatter-sc) | Splatter as a small binary, for simulating single cell data |
-| [bxatlas-rs](https://github.com/GregorLueg/bxatlas-rs) | Building single cell atlases in the cloud |
 | [cubecl-utils-rs](https://github.com/GregorLueg/cubecl-utils-rs) | Utilities for cubecl kernel development |
 
 Benchmarks against other single cell suites live in
