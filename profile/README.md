@@ -43,7 +43,7 @@ install.packages("bixverse", repos = c("https://gregorlueg.r-universe.dev", "htt
 | [node2vec-rs](https://github.com/GregorLueg/node2vec-rs) | node2vec on CPU or via Burn |
 
 ```
-uv pip install scbix   # or bixverse, ann-search, manifolds-rs
+uv pip install bixverse # or scbix, ann-search, manifolds-rs
 ```
 
 ## Rust
