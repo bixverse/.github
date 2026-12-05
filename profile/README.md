@@ -20,14 +20,14 @@ Rust crates with Python wiring.
 | Crate | What it does |
 |---|---|
 | [bixverse-rs](https://github.com/GregorLueg/bixverse-rs) | The numerical engine behind bixverse: single cell (also in Python), bulk and graph numerics. |
-| [scbix](https://github.com/GregorLueg/scbix) | AnnData front end to bixverse-rs |
-| [ann-search-rs](https://github.com/GregorLueg/ann-search-rs) | Approximate nearest neighbour indices |
-| [manifolds-rs](https://github.com/GregorLueg/manifolds-rs) | 2D embeddings: UMAP, tSNE, diffusion maps |
-| [edge-rs](https://github.com/GregorLueg/edge-rs) | edgeR, limma-voom and NEBULA, with GPU support for NEBULA |
-| [bonsai-rs](https://github.com/GregorLueg/bonsai-rs) | Bonsai tree-based visualisation |
-| [cnv-sc-rs](https://github.com/GregorLueg/cnv-sc-rs) | Copy number variation calling in single cell tumour data |
-| [evoc-rs](https://github.com/GregorLueg/evoc-rs) | EVoC clustering |
-| [node2vec-rs](https://github.com/GregorLueg/node2vec-rs) | node2vec on CPU or via Burn |
+| [scbix](https://github.com/bixverse/scbix) | AnnData front end to bixverse-rs |
+| [ann-search-rs](https://github.com/bixverse/ann-search-rs) | Approximate nearest neighbour indices |
+| [manifolds-rs](https://github.com/bixverse/manifolds-rs) | 2D embeddings: UMAP, tSNE, diffusion maps |
+| [edge-rs](https://github.com/bixverse/edge-rs) | edgeR, limma-voom and NEBULA, with GPU support for NEBULA |
+| [bonsai-rs](https://github.com/bixverse/bonsai-rs) | Bonsai tree-based visualisation |
+| [cnv-sc-rs](https://github.com/bixverse/cnv-sc-rs) | Copy number variation calling in single cell tumour data |
+| [evoc-rs](https://github.com/bixverse/evoc-rs) | EVoC clustering |
+| [node2vec-rs](https://github.com/bixverse/node2vec-rs) | node2vec on CPU or via Burn |
 
 ```
 uv pip install bixverse # or scbix, ann-search, manifolds-rs
@@ -56,9 +56,9 @@ Pure Rust crates.
 
 | Crate | What it does |
 |---|---|
-| [sanity-sc-rs](https://github.com/GregorLueg/sanity-sc-rs) | Clean room port of Sanity |
-| [splatter-sc](https://github.com/GregorLueg/splatter-sc) | Splatter as a small binary, for simulating single cell data |
-| [cubecl-utils-rs](https://github.com/GregorLueg/cubecl-utils-rs) | Utilities for cubecl kernel development |
+| [sanity-sc-rs](https://github.com/bixverse/sanity-sc-rs) | Clean room port of Sanity |
+| [splatter-sc](https://github.com/bixverse/splatter-sc) | Splatter as a small binary, for simulating single cell data |
+| [cubecl-utils-rs](https://github.com/bixverse/cubecl-utils-rs) | Utilities for cubecl kernel development |
 
 Benchmarks against other single cell suites live in
 [single-cell-benchmark](https://github.com/GregorLueg/single-cell-benchmark).
