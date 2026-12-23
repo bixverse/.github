@@ -75,41 +75,41 @@
 
 /* Light */
 [data-md-color-scheme="default"] {
-  --bx-navbar-bg: oklch(96% 0.012 55);
-  --bx-border: oklch(80% 0.03 50);
-  --bx-heading: oklch(21% 0.03 35);
-  --md-default-bg-color: oklch(96% 0.012 55);
-  --md-default-fg-color: oklch(21% 0.03 35);
-  --md-default-fg-color--light: oklch(44% 0.035 40);
-  --md-typeset-color: oklch(21% 0.03 35);
-  --md-primary-fg-color: oklch(54% 0.2 35);
-  --md-primary-fg-color--light: oklch(62% 0.19 38);
-  --md-primary-fg-color--dark: oklch(46% 0.19 33);
-  --md-accent-fg-color: oklch(49% 0.2 33);
-  --md-accent-fg-color--transparent: oklch(54% 0.2 35 / 0.1);
-  --md-typeset-a-color: oklch(46% 0.19 33);
-  --md-code-bg-color: oklch(92% 0.022 52);
+  --bx-navbar-bg: oklch(96% 0.0072 215);
+  --bx-border: oklch(80% 0.018 215);
+  --bx-heading: oklch(21% 0.018 215);
+  --md-default-bg-color: oklch(96% 0.0072 215);
+  --md-default-fg-color: oklch(21% 0.018 215);
+  --md-default-fg-color--light: oklch(44% 0.021 215);
+  --md-typeset-color: oklch(21% 0.018 215);
+  --md-primary-fg-color: oklch(47% 0.085 190);
+  --md-primary-fg-color--light: oklch(55% 0.095 190);
+  --md-primary-fg-color--dark: oklch(41% 0.08 190);
+  --md-accent-fg-color: oklch(42% 0.08 190);
+  --md-accent-fg-color--transparent: oklch(47% 0.085 190 / 0.1);
+  --md-typeset-a-color: oklch(41% 0.08 190);
+  --md-code-bg-color: oklch(92% 0.0132 215);
 }
 
 /* Dark */
 [data-md-color-scheme="slate"] {
-  --bx-navbar-bg: oklch(13% 0.012 40);
-  --bx-border: oklch(30% 0.02 45);
-  --bx-heading: oklch(95% 0.012 70);
-  --md-hue: 40;
-  --md-default-bg-color: oklch(13% 0.012 40);
-  --md-default-fg-color: oklch(95% 0.012 70);
-  --md-default-fg-color--light: oklch(73% 0.02 55);
-  --md-typeset-color: oklch(90% 0.015 65);
-  --md-primary-fg-color: oklch(70% 0.19 38);
-  --md-primary-fg-color--light: oklch(76% 0.17 42);
-  --md-primary-fg-color--dark: oklch(54% 0.2 35);
-  --md-accent-fg-color: oklch(76% 0.17 42);
-  --md-accent-fg-color--transparent: oklch(70% 0.19 38 / 0.1);
-  --md-typeset-a-color: oklch(76% 0.16 42);
-  --md-code-bg-color: oklch(18% 0.016 40);
-  --md-footer-bg-color: oklch(16.5% 0.016 40);
-  --md-footer-bg-color--dark: oklch(13% 0.012 40);
+  --bx-navbar-bg: oklch(13% 0.0192 215);
+  --bx-border: oklch(30% 0.032 215);
+  --bx-heading: oklch(95% 0.0192 215);
+  --md-hue: 215;
+  --md-default-bg-color: oklch(13% 0.0192 215);
+  --md-default-fg-color: oklch(95% 0.0192 215);
+  --md-default-fg-color--light: oklch(73% 0.032 215);
+  --md-typeset-color: oklch(90% 0.024 215);
+  --md-primary-fg-color: oklch(80% 0.125 190);
+  --md-primary-fg-color--light: oklch(85% 0.115 190);
+  --md-primary-fg-color--dark: oklch(47% 0.085 190);
+  --md-accent-fg-color: oklch(85% 0.115 190);
+  --md-accent-fg-color--transparent: oklch(80% 0.125 190 / 0.1);
+  --md-typeset-a-color: oklch(84% 0.11 190);
+  --md-code-bg-color: oklch(18% 0.026 215);
+  --md-footer-bg-color: oklch(16.5% 0.0256 215);
+  --md-footer-bg-color--dark: oklch(13% 0.0192 215);
 }
 
 /* Rust: warm paper, dark brown bar */
@@ -173,17 +173,21 @@
 
 /* Material takes one logo, so each scheme paints its mark as a background,
    which works in every browser, unlike `content: url()` on img. */
-.md-header__button.md-logo img {
+.md-header__button.md-logo img,
+.md-nav__button.md-logo img {
   height: 2.2rem;
   visibility: hidden;
 }
 
-.md-header__button.md-logo {
+.md-header__button.md-logo,
+.md-nav__button.md-logo {
   background: url("../../profile/assets/bixverse-mark-light.png") center / auto 2.2rem no-repeat;
 }
 
 [data-md-color-scheme="slate"] .md-header__button.md-logo,
-[data-md-color-scheme="rust"] .md-header__button.md-logo {
+[data-md-color-scheme="slate"] .md-nav__button.md-logo,
+[data-md-color-scheme="rust"] .md-header__button.md-logo,
+[data-md-color-scheme="rust"] .md-nav__button.md-logo {
   background-image: url("../../profile/assets/bixverse-mark-dark.png");
 }
 
