@@ -75,41 +75,41 @@
 
 /* Light */
 [data-md-color-scheme="default"] {
-  --bx-navbar-bg: oklch(96% 0.0072 215);
-  --bx-border: oklch(80% 0.018 215);
-  --bx-heading: oklch(21% 0.018 215);
-  --md-default-bg-color: oklch(96% 0.0072 215);
-  --md-default-fg-color: oklch(21% 0.018 215);
-  --md-default-fg-color--light: oklch(44% 0.021 215);
-  --md-typeset-color: oklch(21% 0.018 215);
-  --md-primary-fg-color: oklch(47% 0.085 190);
-  --md-primary-fg-color--light: oklch(55% 0.095 190);
-  --md-primary-fg-color--dark: oklch(41% 0.08 190);
-  --md-accent-fg-color: oklch(42% 0.08 190);
-  --md-accent-fg-color--transparent: oklch(47% 0.085 190 / 0.1);
-  --md-typeset-a-color: oklch(41% 0.08 190);
-  --md-code-bg-color: oklch(92% 0.0132 215);
+  --bx-navbar-bg: oklch(96% 0.0072 242);
+  --bx-border: oklch(80% 0.018 242);
+  --bx-heading: oklch(21% 0.018 242);
+  --md-default-bg-color: oklch(96% 0.0072 242);
+  --md-default-fg-color: oklch(21% 0.018 242);
+  --md-default-fg-color--light: oklch(44% 0.021 242);
+  --md-typeset-color: oklch(21% 0.018 242);
+  --md-primary-fg-color: oklch(52% 0.088 242);
+  --md-primary-fg-color--light: oklch(59% 0.09 242);
+  --md-primary-fg-color--dark: oklch(44% 0.085 242);
+  --md-accent-fg-color: oklch(48% 0.09 242);
+  --md-accent-fg-color--transparent: oklch(52% 0.088 242 / 0.1);
+  --md-typeset-a-color: oklch(44% 0.085 242);
+  --md-code-bg-color: oklch(92% 0.0132 242);
 }
 
 /* Dark */
 [data-md-color-scheme="slate"] {
-  --bx-navbar-bg: oklch(13% 0.0192 215);
-  --bx-border: oklch(30% 0.032 215);
-  --bx-heading: oklch(95% 0.0192 215);
-  --md-hue: 215;
-  --md-default-bg-color: oklch(13% 0.0192 215);
-  --md-default-fg-color: oklch(95% 0.0192 215);
-  --md-default-fg-color--light: oklch(73% 0.032 215);
-  --md-typeset-color: oklch(90% 0.024 215);
-  --md-primary-fg-color: oklch(80% 0.125 190);
-  --md-primary-fg-color--light: oklch(85% 0.115 190);
-  --md-primary-fg-color--dark: oklch(47% 0.085 190);
-  --md-accent-fg-color: oklch(85% 0.115 190);
-  --md-accent-fg-color--transparent: oklch(80% 0.125 190 / 0.1);
-  --md-typeset-a-color: oklch(84% 0.11 190);
-  --md-code-bg-color: oklch(18% 0.026 215);
-  --md-footer-bg-color: oklch(16.5% 0.0256 215);
-  --md-footer-bg-color--dark: oklch(13% 0.0192 215);
+  --bx-navbar-bg: oklch(13% 0.0192 242);
+  --bx-border: oklch(30% 0.032 242);
+  --bx-heading: oklch(95% 0.0192 242);
+  --md-hue: 242;
+  --md-default-bg-color: oklch(13% 0.0192 242);
+  --md-default-fg-color: oklch(95% 0.0192 242);
+  --md-default-fg-color--light: oklch(73% 0.032 242);
+  --md-typeset-color: oklch(90% 0.024 242);
+  --md-primary-fg-color: oklch(61.5% 0.09 242);
+  --md-primary-fg-color--light: oklch(69% 0.09 242);
+  --md-primary-fg-color--dark: oklch(52% 0.088 242);
+  --md-accent-fg-color: oklch(75% 0.1 242);
+  --md-accent-fg-color--transparent: oklch(61.5% 0.09 242 / 0.12);
+  --md-typeset-a-color: oklch(75% 0.09 242);
+  --md-code-bg-color: oklch(18% 0.026 242);
+  --md-footer-bg-color: oklch(16.5% 0.0256 242);
+  --md-footer-bg-color--dark: oklch(13% 0.0192 242);
 }
 
 /* Rust: warm paper, dark brown bar */
