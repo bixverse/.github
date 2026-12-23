@@ -29,6 +29,7 @@ Rust crates with Python wiring.
 | [evoc-rs](https://github.com/bixverse/evoc-rs) | EVoC clustering |
 | [node2vec-rs](https://github.com/bixverse/node2vec-rs) | node2vec on CPU or via Burn |
 | [milk-rs](https://github.com/bixverse/milk-rs) | MILK: recursive greedy radius-cover clustering of cells into a tree |
+| [bxatlas-rs](https://github.com/bixverse/bxatlas-rs) | Atlas-scale, cloud-first storage for single cell counts. Pre-release: API and on-disk layout can still change |
 
 ```
 uv pip install bixverse # or scbix, ann-search, manifolds-rs, milk-rs
