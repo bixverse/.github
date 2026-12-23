@@ -1,61 +1,121 @@
-/* bixverse look for mkdocs-material, colours taken from the logos. Expects
-   `primary: custom` and `accent: custom` in both palettes of mkdocs.yml. */
+/* bixverse look for the docs sites (Zensical or mkdocs-material). Colours and
+   fonts follow the bixverse website. Expects `primary: custom` and
+   `accent: custom` in every palette of mkdocs.yml. Schemes: slate (dark),
+   default (light) and rust. */
+
+@font-face {
+  font-family: "Funnel Display";
+  font-weight: 300 800;
+  font-display: swap;
+  src: url("fonts/funnel-display-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Funnel Display";
+  font-weight: 300 800;
+  font-display: swap;
+  src: url("fonts/funnel-display-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Funnel Sans";
+  font-weight: 300 800;
+  font-display: swap;
+  src: url("fonts/funnel-sans-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Funnel Sans";
+  font-weight: 300 800;
+  font-display: swap;
+  src: url("fonts/funnel-sans-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/jetbrains-mono-400-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/jetbrains-mono-400-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
 
 :root {
-  --md-text-font-family: system-ui, -apple-system, "Segoe UI", Roboto,
-    "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif;
-  --md-code-font-family: SFMono-Regular, Menlo, Monaco, Consolas,
-    "Liberation Mono", "Courier New", monospace;
+  --md-text-font: "Funnel Sans";
+  --md-code-font: "JetBrains Mono";
+  --bx-display-font: "Funnel Display", "Funnel Sans", system-ui, sans-serif;
 }
 
-body,
-input {
-  font-family: var(--md-text-font-family);
-}
-
-code,
-kbd,
-pre {
-  font-family: var(--md-code-font-family);
-}
-
-/* Navbar backgrounds match the icon backgrounds, so the logo has no visible
-   box around it. Coral on white is 2.7:1, so light mode hovers in a darker
-   coral and keeps the logo coral for non-text marks. */
+/* Light */
 [data-md-color-scheme="default"] {
-  --bx-navbar-bg: #ffffff;
-  --bx-border: #dde3ea;
-  --bx-heading: #0c1e36;
-  --md-primary-fg-color: #457596;
-  --md-primary-fg-color--light: #6b93b0;
-  --md-primary-fg-color--dark: #2f5873;
-  --md-accent-fg-color: #c4532f;
-  --md-accent-fg-color--transparent: rgba(243, 123, 92, 0.1);
-  --md-typeset-a-color: #457596;
-  --md-default-fg-color: #0c1e36;
-  --md-default-fg-color--light: #545a66;
-  --md-typeset-color: #0c1e36;
-  --md-code-bg-color: #f4f6f9;
+  --bx-navbar-bg: oklch(96% 0.012 55);
+  --bx-border: oklch(80% 0.03 50);
+  --bx-heading: oklch(21% 0.03 35);
+  --md-default-bg-color: oklch(96% 0.012 55);
+  --md-default-fg-color: oklch(21% 0.03 35);
+  --md-default-fg-color--light: oklch(44% 0.035 40);
+  --md-typeset-color: oklch(21% 0.03 35);
+  --md-primary-fg-color: oklch(54% 0.2 35);
+  --md-primary-fg-color--light: oklch(62% 0.19 38);
+  --md-primary-fg-color--dark: oklch(46% 0.19 33);
+  --md-accent-fg-color: oklch(49% 0.2 33);
+  --md-accent-fg-color--transparent: oklch(54% 0.2 35 / 0.1);
+  --md-typeset-a-color: oklch(46% 0.19 33);
+  --md-code-bg-color: oklch(92% 0.022 52);
 }
 
+/* Dark */
 [data-md-color-scheme="slate"] {
-  --bx-navbar-bg: #111924;
-  --bx-border: #2a3443;
-  --bx-heading: #fcfcfc;
-  --md-hue: 215;
-  --md-primary-fg-color: #4a7ca2;
-  --md-primary-fg-color--light: #7fb0d6;
-  --md-primary-fg-color--dark: #355d7c;
-  --md-accent-fg-color: #ef795a;
-  --md-accent-fg-color--transparent: rgba(239, 121, 90, 0.1);
-  --md-typeset-a-color: #7fb0d6;
-  --md-default-bg-color: #121824;
-  --md-default-fg-color: #e6e9ee;
-  --md-default-fg-color--light: #9aa3b2;
-  --md-typeset-color: #e6e9ee;
-  --md-code-bg-color: #1a2230;
-  --md-footer-bg-color: #1a2230;
-  --md-footer-bg-color--dark: #111924;
+  --bx-navbar-bg: oklch(13% 0.012 40);
+  --bx-border: oklch(30% 0.02 45);
+  --bx-heading: oklch(95% 0.012 70);
+  --md-hue: 40;
+  --md-default-bg-color: oklch(13% 0.012 40);
+  --md-default-fg-color: oklch(95% 0.012 70);
+  --md-default-fg-color--light: oklch(73% 0.02 55);
+  --md-typeset-color: oklch(90% 0.015 65);
+  --md-primary-fg-color: oklch(70% 0.19 38);
+  --md-primary-fg-color--light: oklch(76% 0.17 42);
+  --md-primary-fg-color--dark: oklch(54% 0.2 35);
+  --md-accent-fg-color: oklch(76% 0.17 42);
+  --md-accent-fg-color--transparent: oklch(70% 0.19 38 / 0.1);
+  --md-typeset-a-color: oklch(76% 0.16 42);
+  --md-code-bg-color: oklch(18% 0.016 40);
+  --md-footer-bg-color: oklch(16.5% 0.016 40);
+  --md-footer-bg-color--dark: oklch(13% 0.012 40);
+}
+
+/* Rust: warm paper, dark brown bar */
+[data-md-color-scheme="rust"] {
+  --bx-navbar-bg: #3b2e2a;
+  --bx-border: #c9b8a4;
+  --bx-heading: #3b2e2a;
+  --md-default-bg-color: #ece4d8;
+  --md-default-fg-color: #262625;
+  --md-default-fg-color--light: #5c4f45;
+  --md-default-fg-color--lighter: #8a7b6c;
+  --md-typeset-color: #262625;
+  --md-primary-fg-color: #b7410e;
+  --md-primary-fg-color--light: #cf5a22;
+  --md-primary-fg-color--dark: #8a3a12;
+  --md-accent-fg-color: #8a3a12;
+  --md-accent-fg-color--transparent: rgba(183, 65, 14, 0.1);
+  --md-typeset-a-color: #8a3a12;
+  --md-code-bg-color: #e0d6c6;
+  --md-code-fg-color: #2b2420;
+  --md-footer-bg-color: #3b2e2a;
+  --md-footer-bg-color--dark: #2c211e;
 }
 
 /* Header and tab bar read as one flat navbar, not a coloured banner. */
@@ -75,22 +135,40 @@ pre {
   box-shadow: none;
 }
 
+/* The rust bar is dark while its page is light. */
+[data-md-color-scheme="rust"] .md-header,
+[data-md-color-scheme="rust"] .md-tabs,
+[data-md-color-scheme="rust"] .md-tabs__link,
+[data-md-color-scheme="rust"] .md-search__button {
+  color: #f3ece0;
+}
+
+[data-md-color-scheme="rust"] .md-search__button::before {
+  background-color: #f3ece0;
+}
+
+[data-md-color-scheme="rust"] .md-search__button::after {
+  background: #00000042;
+}
+
 .md-header__title {
   font-weight: 500;
 }
 
-/* Material takes one logo. Dark mode hides it and paints the dark icon as a
-   background, which works in every browser, unlike `content: url()` on img. */
+/* Material takes one logo, so each scheme paints its mark as a background,
+   which works in every browser, unlike `content: url()` on img. */
 .md-header__button.md-logo img {
   height: 2.2rem;
-}
-
-[data-md-color-scheme="slate"] .md-header__button.md-logo {
-  background: url("../../profile/assets/bixverse-icon-dark.png") center / 2.2rem no-repeat;
-}
-
-[data-md-color-scheme="slate"] .md-header__button.md-logo img {
   visibility: hidden;
+}
+
+.md-header__button.md-logo {
+  background: url("../../profile/assets/bixverse-mark-light.png") center / auto 2.2rem no-repeat;
+}
+
+[data-md-color-scheme="slate"] .md-header__button.md-logo,
+[data-md-color-scheme="rust"] .md-header__button.md-logo {
+  background-image: url("../../profile/assets/bixverse-mark-dark.png");
 }
 
 .md-tabs__link {
@@ -121,6 +199,7 @@ pre {
 .md-typeset h2,
 .md-typeset h3,
 .md-typeset h4 {
+  font-family: var(--bx-display-font);
   color: var(--bx-heading);
   font-weight: 500;
   letter-spacing: normal;
@@ -159,4 +238,9 @@ pre {
 
 .md-nav__link--active {
   color: var(--md-typeset-a-color);
+}
+
+/* Code in a notebook text cell has no inner <code>, which scrolls elsewhere. */
+.md-typeset .jp-RenderedMarkdown pre {
+  overflow-x: auto;
 }
