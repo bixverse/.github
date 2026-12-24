@@ -281,3 +281,16 @@
     display: none;
   }
 }
+
+/* Identifiers in narrow table columns must not break mid-word. */
+.md-typeset td code {
+  word-break: normal;
+  overflow-wrap: normal;
+}
+
+/* The copy button only lights up on hover, which touch screens lack. */
+@media (hover: none) {
+  .md-code__button::after {
+    background-color: var(--md-default-fg-color--light);
+  }
+}
