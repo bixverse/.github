@@ -239,6 +239,45 @@
   overflow-x: auto;
 }
 /* The hidden permalink can wrap a title onto a blank second line on phones. */
-.md-typeset h1 > .headerlink {
+.md-typeset h1 > .headerlink,
+.md-typeset h2 > .headerlink,
+.md-typeset h3 > .headerlink {
   position: absolute;
+}
+
+/* Zensical's light syntax colours fall below 4.5:1 on these code backgrounds. */
+[data-md-color-scheme="default"] .highlight,
+[data-md-color-scheme="rust"] .highlight {
+  --md-code-hl-keyword-color: #2b539c;
+  --md-code-hl-function-color: #85318f;
+  --md-code-hl-number-color: #ac1c1c;
+  --md-code-hl-string-color: #12613a;
+  --md-code-hl-constant-color: #5540b8;
+  --md-code-hl-operator-color: #554a42;
+  --md-code-hl-punctuation-color: #554a42;
+  --md-code-hl-comment-color: #554a42;
+  --md-code-hl-special-color: #a30f42;
+  --md-code-hl-variable-color: #554a42;
+  --md-code-hl-generic-color: #554a42;
+}
+
+/* The default underline is invisible on the rust tab bar. */
+[data-md-color-scheme="rust"] .md-tabs__item--active {
+  border-bottom-color: #f3ece0;
+}
+
+/* Notebook tables: tighter cells so wide ones are not clipped. */
+.md-typeset .jupyter-wrapper div.jp-RenderedHTML table.dataframe th,
+.md-typeset .jupyter-wrapper div.jp-RenderedHTML table.dataframe td {
+  padding: .35em .6em;
+  min-width: 0;
+}
+
+/* Notebook prompt numbers waste a phone's width. */
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .jp-InputPrompt,
+  .md-typeset .jp-OutputPrompt,
+  .md-typeset .jp-InputArea::after {
+    display: none;
+  }
 }
